@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kglib.dev/schemas/redaction_config.schema.json",
+  "title": "KGLib RedactionConfig",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enable redaction before LLM calls."
+    },
+    "replacement_template": {
+      "type": "string",
+      "default": "[REDACTED:{name}]",
+      "description": "Template used when a rule has no explicit replacement."
+    },
+    "rules": {
+      "type": "array",
+      "description": "Custom redaction rules (regex).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "pattern"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pattern": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Python regex pattern."
+          },
+          "replacement": {
+            "type": "string",
+            "description": "Optional rule-specific replacement text."
+          }
+        }
+      }
+    }
+  }
+}

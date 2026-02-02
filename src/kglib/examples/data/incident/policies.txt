@@ -1,0 +1,4 @@
+# Policies
+Policy: P1 Availability
+Applies to: Payments API
+Applies to: Checkout UI

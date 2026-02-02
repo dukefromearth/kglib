@@ -1,0 +1,16 @@
+{
+  "allow_llm": true,
+  "structured_schema_hash": "bec681176c1c7d5296333dd72ed93e5ce12849a11488fc8a70982e88b2a60c3c",
+  "provider": "openai-compat",
+  "model": "local-code-model",
+  "base_url": "http://localhost:1234/v1",
+  "include_titles": true,
+  "include_line_numbers": true,
+  "max_chunks": 80,
+  "max_tokens": 2048,
+  "min_coverage": 0.9,
+  "consistency_runs": 2,
+  "structured_max_attempts": 3,
+  "structured_truncation_max_tokens_multiplier": 2.0,
+  "system_prompt": "You split code and technical docs into coherent, self-contained chunks for retrieval. Prefer class/function-level chunks, keep signatures and docstrings together, and avoid mixing unrelated files. Return ONLY valid JSON in the required schema."
+}

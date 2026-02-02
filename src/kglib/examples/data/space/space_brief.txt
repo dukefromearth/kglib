@@ -1,0 +1,16 @@
+NASA is leading the Artemis program to return humans to the Moon and build a sustained presence.
+Artemis III plans to land astronauts near the lunar south pole using the SpaceX Starship Human Landing System (HLS).
+The Lunar Gateway will be assembled in a near-rectilinear halo orbit (NRHO) around the Moon.
+Gateway partners include NASA (USA), ESA (Europe), JAXA (Japan), and CSA (Canada).
+Gateway logistics will be handled by SpaceX Falcon Heavy and SpaceX Dragon XL cargoships.
+Orion spacecraft, launched by NASA's SLS rocket, will ferry crew to Gateway.
+
+SpaceX is developing Starship as a fully reusable super heavy-lift launch vehicle.
+Starship HLS is a lunar variant that will rendezvous with Orion and deliver crew to the Moon.
+Falcon Heavy is an operational heavy-lift rocket used for science missions and Gateway logistics.
+
+The International Space Station (ISS) is a modular space station in low Earth orbit.
+Partners of ISS include NASA, Roscosmos, ESA, JAXA, and CSA.
+Crew and cargo to ISS are currently provided by SpaceX Crew Dragon, SpaceX Cargo Dragon, and Roscosmos Soyuz/Progress.
+
+Upcoming science payloads: ESA's HERACLES rover (predecessor concept), NASA's VIPER rover for lunar south pole volatiles, JAXA's HTV-X for cargo.

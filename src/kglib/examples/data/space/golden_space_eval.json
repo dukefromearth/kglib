@@ -1,0 +1,28 @@
+[
+  {
+    "question": "Which agencies partner on the Lunar Gateway?",
+    "answer": "NASA, ESA, JAXA, and CSA are partners on the Lunar Gateway.",
+    "contexts": [
+       "Orion spacecraft, launched by NASA's SLS rocket, will ferry crew to Gateway."
+    ],
+    "ground_truth": [
+      "NASA, ESA, JAXA, CSA"
+    ]
+  },
+  {
+    "question": "Which vehicle will land Artemis III astronauts on the Moon?",
+    "answer": "SpaceX Starship Human Landing System will land Artemis III astronauts at the lunar south pole.",
+    "contexts": [
+      "Artemis III plans to land astronauts near the lunar south pole using the SpaceX Starship Human Landing System (HLS)."
+    ],
+    "ground_truth": ["SpaceX Starship HLS"]
+  },
+  {
+    "question": "What rocket launches the Orion spacecraft for Artemis missions?",
+    "answer": "NASA's SLS rocket launches Orion for Artemis missions.",
+    "contexts": [
+      "Gateway partners include NASA (USA), ESA (Europe), JAXA (Japan), and CSA (Canada)."
+    ],
+    "ground_truth": ["SLS"]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "telemetry_log": "telemetry.jsonl",
+  "telemetry_brief": true,
+  "telemetry_health": true,
+  "schema_mismatch_budget": 0,
+  "schema_missing_budget": 0,
+  "schema_unknown_budget": 0
+}

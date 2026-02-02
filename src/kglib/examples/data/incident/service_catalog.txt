@@ -1,0 +1,9 @@
+# Service catalog
+Service: Payments API
+Depends on: Auth Service
+Depends on: Payments DB
+Owned by: Payments SRE
+
+Service: Checkout UI
+Depends on: Payments API
+Owned by: Web Platform

@@ -1,0 +1,9 @@
+{
+  "deny_node_types": ["Secret"],
+  "deny_edge_types": ["SENSITIVE_REL"],
+  "classification_key": "classification",
+  "deny_classifications": ["secret", "restricted"],
+  "redact_node_properties": ["pii", "secrets"],
+  "redact_edge_properties": ["notes"],
+  "redact_value": "[REDACTED]"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": "openai-compat",
+  "model": "mistralai/ministral-3-14b-reasoning",
+  "base_url": "http://localhost:1234/v1",
+  "allow_llm": true,
+  "redact": true,
+  "max_chars": 120000,
+  "max_chunks": 32,
+  "include_titles": true,
+  "include_line_numbers": false,
+  "structured_schema_hash": "bec681176c1c7d5296333dd72ed93e5ce12849a11488fc8a70982e88b2a60c3c"
+}

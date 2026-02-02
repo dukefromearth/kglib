@@ -1,0 +1,7 @@
+# Team ownership
+Team: Payments SRE
+Owns: Payments API
+Owns: Payments DB
+
+Team: Web Platform
+Owns: Checkout UI

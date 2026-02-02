@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "Service:Payments",
+      "type": "Service",
+      "properties": {
+        "name": "Payments"
+      }
+    },
+    {
+      "id": "Service:Auth",
+      "type": "Service",
+      "properties": {
+        "name": "Auth"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "DEPENDS_ON:Service:Payments->Service:Auth",
+      "src": "Service:Payments",
+      "dst": "Service:Auth",
+      "type": "DEPENDS_ON",
+      "properties": {}
+    }
+  ]
+}

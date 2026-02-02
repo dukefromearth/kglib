@@ -1,0 +1,17 @@
+{
+  "node_types": {
+    "Service": {
+      "name": "Service",
+      "required_properties": ["name"],
+      "optional_properties": []
+    }
+  },
+  "edge_types": {
+    "DEPENDS_ON": {
+      "name": "DEPENDS_ON",
+      "allowed_src": ["Service"],
+      "allowed_dst": ["Service"],
+      "required_properties": []
+    }
+  }
+}

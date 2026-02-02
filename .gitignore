@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+.DS_Store
+repo_graph.json
+repo_graph_subgraph_and_reverse_deps.json
+repo_graph_outline.json
+repo_graph_minimap.json

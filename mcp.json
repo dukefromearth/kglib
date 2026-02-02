@@ -1,0 +1,14 @@
+{
+  "repo_root": ".",
+  "graph_json": "repo_graph.json",
+  "build_graph": true,
+  "transport": "http",
+  "host": "0.0.0.0",
+  "port": 8000,
+  "path": "/mcp",
+  "resource_allow_paths": [
+    "src/**",
+    "README.md",
+    "KG_*.md"
+  ]
+}

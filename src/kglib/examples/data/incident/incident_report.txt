@@ -1,0 +1,6 @@
+# Incident report
+Incident: INC-1007
+Summary: Elevated 500s caused by Auth Service latency.
+Impacted: Payments API
+Impacted: Checkout UI
+Customer: Acme Corp
